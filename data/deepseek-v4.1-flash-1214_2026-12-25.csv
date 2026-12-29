@@ -1,0 +1,71 @@
+route,quantization,result,check1_jsd,check2_tv,input_usd_per_m,cached_usd_per_m,output_usd_per_m
+modelrun/fp4,fp4,matches in check 1; no usable logprobs,0.037,,0.0350,0.00100,0.220
+fireworks/spot/flex,,matches in both checks,0.030,0.082,0.0375,0.00000,0.300
+hyperbolic/fp4,fp4,matches in both checks,0.034,0.065,0.0525,0.00105,0.210
+together/spot,,matches in both checks,0.042,0.065,0.0600,0.00120,0.240
+cloudflare,,matches in both checks,0.032,0.052,0.0750,0.00000,0.300
+sail-research/fp4/us,fp4,matches in both checks,0.042,0.100,0.0900,0.00060,0.240
+sail-research/fp4,fp4,matches in both checks,0.044,0.079,0.0900,0.00060,0.240
+morph/fp8,fp8,matches in both checks,0.049,0.060,0.0500,0.00200,0.300
+siliconflow/fp8,fp8,matches in check 1; no usable logprobs,0.015,,0.0750,0.00150,0.300
+fireworks/spot,,matches in both checks,0.039,0.069,0.0750,0.00150,0.300
+stepfun/fp8,fp8,matches in both checks,0.055,0.069,0.0750,0.00150,0.300
+pareto-inference/fp8,fp8,matches in both checks,0.032,0.058,0.0750,0.00150,0.300
+parasail/fp8,fp8,matches in both checks,0.033,0.066,0.0750,0.00150,0.300
+pearl-research/fp4,fp4,matches in both checks,0.036,0.069,0.0500,0.00300,0.300
+tenstorrent/fp8,fp8,matches in check 1; no usable logprobs,0.040,,0.1000,0.00100,0.300
+nex-agi,,matches in check 1; no usable logprobs,0.052,,0.0825,0.00165,0.330
+krea/fp8,fp8,matches in check 1; no usable logprobs,0.049,,0.0750,0.00150,0.400
+dekallm,,matches in both checks,0.033,0.051,0.0360,0.00500,0.300
+alchemy/fp8,fp8,matches in both checks,0.032,0.051,0.0900,0.00180,0.360
+anyscale,,matches in both checks,0.032,0.048,0.0900,0.00180,0.360
+fireworks/us/spot,,matches in both checks,0.033,0.081,0.0938,0.00187,0.375
+fireworks/flex,,matches in both checks,0.018,0.082,0.0750,0.00000,0.600
+deepinfra/fp8,fp8,matches in check 1; no usable logprobs,0.028,,0.0980,0.00290,0.294
+relace,,differs,0.045,0.143,0.1000,0.00200,0.400
+cohere/fp8,fp8,matches in both checks,0.025,0.072,0.1000,0.00250,0.375
+doubleword/fp8/us,fp8,matches in check 1; no usable logprobs,0.030,,0.0700,0.00490,0.320
+doubleword/fp8,fp8,matches in check 1; no usable logprobs,0.025,,0.0700,0.00490,0.320
+perplexity,,matches in check 1; no usable logprobs,0.067,,0.1050,0.00210,0.420
+inworld/us,,matches in check 1; no usable logprobs,0.024,,0.1050,0.00210,0.420
+reka,,differs,0.089,0.481,0.1000,0.00300,0.400
+makora/fp8,fp8,matches in both checks,0.043,0.054,0.1000,0.00300,0.400
+particle-ai/us,fp8,matches in both checks,0.033,0.048,0.0575,0.00492,0.450
+streamlake/fp8,fp8,matches in both checks,0.020,0.053,0.1200,0.00240,0.480
+river,,matches in check 1; no usable logprobs,0.052,,0.1200,0.00240,0.480
+primeintellect,,matches in both checks,0.025,0.059,0.1200,0.00240,0.480
+modal,,matches in both checks,0.030,0.053,0.1250,0.00250,0.500
+inceptron/fp4,fp4,matches in both checks,0.032,0.062,0.1200,0.00300,0.500
+doubleword/fp8/eu,fp8,matches in check 1; no usable logprobs,0.029,,0.1000,0.00490,0.450
+inference-net/fp8/us,fp8,matches in check 1; no usable logprobs,0.036,,0.1400,0.00600,0.220
+inference-net/fp8,fp8,matches in check 1; no usable logprobs,0.039,,0.1400,0.00600,0.220
+relace/prime,,differs,0.056,0.140,0.0200,0.01400,0.100
+wafer/mxfp4,mxfp4,matches in both checks,0.030,0.058,0.0660,0.00650,0.500
+wafer/us,mxfp4,matches in both checks,0.022,0.048,0.0360,0.01000,0.350
+featherless/fp8,fp8,unclear,0.103,,0.1000,0.00400,0.600
+venice/fp8,fp8,matches in check 1; no usable logprobs,0.051,,0.1125,0.00562,0.450
+digitalocean,,matches in both checks,0.036,0.059,0.1500,0.00300,0.600
+coreweave/fp8,fp8,matches in both checks,0.034,0.082,0.1500,0.00300,0.600
+fireworks,,matches in both checks,0.042,0.066,0.1500,0.00300,0.600
+deepseek,,not tested,,,0.1500,0.00300,0.600
+inferact-vllm/openrouter,,matches in both checks,0.051,0.063,0.0340,0.01200,0.460
+alibaba,,matches in check 1; no usable logprobs,0.035,,0.1650,0.00330,0.660
+primalabs/mxfp4,mxfp4,matches in both checks,0.043,0.060,0.0200,0.01800,0.100
+ionstream,,differs,0.053,0.145,0.1100,0.01400,0.100
+fireworks/us,,matches in both checks,0.040,0.074,0.1875,0.00375,0.750
+crusoe/fp8,fp8,matches in check 1; no usable logprobs,0.027,,0.2117,0.00511,0.876
+together,,matches in both checks,0.027,0.067,0.2400,0.00480,0.960
+friendli,,matches in check 1; no usable logprobs,0.044,,0.2500,0.00500,1.000
+modal/fast,,matches in both checks,0.057,0.044,0.2500,0.00500,1.000
+together/us,,matches in both checks,0.032,0.056,0.3000,0.00600,1.200
+baseten/us,,matches in check 1; no usable logprobs,0.041,,0.3250,0.00650,1.300
+baseten,,matches in check 1; no usable logprobs,0.060,,0.3250,0.00650,1.300
+fireworks/ultrafast,,matches in both checks,0.025,0.060,0.3750,0.00750,1.500
+baseten/fast,,matches in check 1; no usable logprobs,0.033,,0.6500,0.01300,2.600
+particle-ai/us/fast,fp8,matches in both checks,0.026,0.044,0.7000,0.01400,2.800
+ornn/fp8,fp8,matches in both checks,0.029,0.048,0.0100,0.09000,0.120
+inference-net/us/fast,fp8,matches in check 1; no usable logprobs,0.043,,0.5440,0.04900,2.205
+inference-net/fast,fp8,matches in check 1; no usable logprobs,0.032,,0.5440,0.04900,2.205
+morph/fast,fp8,matches in both checks,0.029,0.066,0.5850,0.04500,2.365
+chutes/fp8,fp8,matches in check 1; no usable logprobs,0.040,,0.5500,0.07700,1.400
+inferact-vllm/fast,,not enough data,,,0.9000,0.08500,3.650
